@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=ADC_IN Pin=S2-1
+Added Pin To Net: NetName=3V3/2 Pin=S2-2
+Added Member To Class: ClassName=Sheet1 Member=Component S2 TA17
+Added Room: Name=Sheet1

@@ -1,0 +1,40 @@
+# ==========================================
+# Altium Designer .gitignore
+# ==========================================
+
+# Thư mục lịch sử lưu tự động (Local History)
+History/
+*/History/
+
+# Thư mục xuất file (Gerbers, BOM, NC Drill, PDF, v.v.)
+Project Outputs*/
+Project Outputs for */
+
+# Thư mục xem trước (Previews)
+__Previews/
+*/__Previews/
+
+# File khóa (Lock files - tạo ra khi đang mở file trong Altium)
+*.lck
+
+# File Log và Báo cáo (Reports)
+*.LOG
+*.REP
+*.RPT
+*.ERR
+*.htm
+*.html
+
+# File tạm và file backup
+*.~*
+*.zip
+*.PcbDocPreview
+*.SchDocPreview
+
+# Các file HTML được tạo tự động khi chạy OutJob hoặc compile
+*.OutJob.htm
+*.PcbDoc.htm
+*.SchDoc.htm
+
+# File cấu trúc dự án (thường tự tạo lại được)
+*.PrjPcbStructure

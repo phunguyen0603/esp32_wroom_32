@@ -1,0 +1,12 @@
+Added Component: Designator=S2(TA17)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "BRAND"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PACKAGE"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PART NO"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "STOCK CODE"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SUPPLIER"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TYPE"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=ADC_IN Pin=S2-1
+Added Pin To Net: NetName=3V3/2 Pin=S2-2
+Added Member To Class: ClassName=Sheet1 Member=Component S2 TA17
+Added Room: Name=Sheet1

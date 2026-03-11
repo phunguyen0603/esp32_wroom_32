@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=PGND Pin=L3-1
+Removed Pin From Net: NetName=PGND Pin=P2-1
+Removed Pin From Net: NetName=VIN Pin=P2-2
+Added Pin To Net: NetName=VIN Pin=P2-1
+Added Pin To Net: NetName=PGND Pin=P2-2
+Added Room: Name=Sheet1
